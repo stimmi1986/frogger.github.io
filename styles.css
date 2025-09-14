@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  background: #0e0e12;
+  color: #eee;
+  font: 16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell;
+}
+
+#ui {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  background: #1118;
+  padding: 8px 12px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+}
+
+.mode {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+#easyButton{
+  background: rgb(0, 250, 255);
+}
+
+#mediumButton{
+  background: rgba(100, 250, 0, 0.5);
+}
+
+#hardButton {
+  background: rgba(100, 0, 0, 0.5);
+}
+
+Button {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  transition: background 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+#score {
+  font-weight: 700;
+}
+
+canvas {
+  width: min(92vw, 900px);
+  aspect-ratio: 16/9;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px #0008;
+}
